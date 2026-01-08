@@ -1,0 +1,77 @@
+description,amount,date,category
+Uber cab to office,180,2025-10-01,TRAVEL
+Ola cab home,220,2025-10-02,TRAVEL
+Auto fare to station,90,2025-10-03,TRAVEL
+Bus pass recharge,500,2025-09-28,TRAVEL
+Flight ticket to Delhi,5500,2025-09-15,TRAVEL
+Cab to airport,450,2025-10-14,TRAVEL
+Taxi from airport,500,2025-10-16,TRAVEL
+Local train ticket,40,2025-10-19,TRAVEL
+Petrol for bike,500,2025-10-04,TRAVEL
+Night cab from party,320,2025-10-26,TRAVEL
+
+Monthly house rent,8000,2025-10-01,RENT
+PG room rent,6000,2025-09-01,RENT
+Hostel fees,4500,2025-08-01,RENT
+Room rent payment,7000,2025-07-01,RENT
+Flat rent to owner,9000,2025-11-01,RENT
+Shared room rent,5500,2025-06-01,RENT
+Studio apartment rent,12000,2025-05-01,RENT
+Rent paid via UPI,7500,2025-04-01,RENT
+Monthly hostel rent,4800,2025-03-01,RENT
+Rent for PG bed,6200,2025-02-01,RENT
+
+Electricity bill,1200,2025-10-10,BILLS
+Mobile postpaid bill,699,2025-10-12,BILLS
+WiFi internet bill,899,2025-10-15,BILLS
+DTH recharge,400,2025-10-17,BILLS
+Water bill,300,2025-10-18,BILLS
+Gas cylinder bill,1100,2025-09-05,BILLS
+Credit card bill payment,2500,2025-09-08,BILLS
+Laptop EMI payment,3000,2025-10-20,BILLS
+Education loan EMI,4200,2025-10-21,BILLS
+Electricity bill for room,950,2025-09-12,BILLS
+
+Myntra t-shirt,899,2025-09-20,SHOPPING
+Amazon headphones,1499,2025-09-22,SHOPPING
+Flipkart jeans,1299,2025-09-25,SHOPPING
+Shopping mall clothes,2500,2025-08-30,SHOPPING
+Online shoes purchase,1999,2025-08-15,SHOPPING
+New backpack purchase,1599,2025-09-18,SHOPPING
+Online watch order,1799,2025-09-27,SHOPPING
+Phone cover shopping,299,2025-10-03,SHOPPING
+Amazon home decor,999,2025-10-09,SHOPPING
+Online sunglasses purchase,799,2025-10-11,SHOPPING
+
+Movie tickets with friends,400,2025-09-10,PERSONAL
+Cafe coffee day,250,2025-09-11,PERSONAL
+Friend birthday gift,700,2025-09-12,PERSONAL
+Salon haircut,300,2025-09-18,PERSONAL
+Gym membership fee,1200,2025-09-05,PERSONAL
+Online course payment,999,2025-10-24,PERSONAL
+Streaming subscription,199,2025-10-25,PERSONAL
+Temple donation,150,2025-09-02,PERSONAL
+Park entry ticket,50,2025-09-03,PERSONAL
+Spa and massage,1800,2025-10-06,PERSONAL
+
+Random cash withdraw,2000,2025-09-07,OTHER
+Office party contribution,500,2025-09-09,OTHER
+Penalty fine payment,300,2025-09-14,OTHER
+UPI transfer to friend,800,2025-09-16,OTHER
+Miscellaneous small expense,150,2025-09-19,OTHER
+Office reimbursement pending,0,2025-09-21,OTHER
+Unknown UPI transaction,250,2025-10-01,OTHER
+Parking fine,200,2025-10-05,OTHER
+Society maintenance charges,1000,2025-10-08,OTHER
+Cash given to family,3000,2025-10-13,OTHER
+
+Mango milkshake,120,2025-10-01,FOOD
+Apple juice,80,2025-10-02,FOOD
+Cold coffee,150,2025-10-03,FOOD
+Orange juice bottle,60,2025-10-04,FOOD
+Chocolate milkshake,130,2025-10-05,FOOD
+Lassi from dairy,90,2025-10-06,FOOD
+Fresh fruit juice,100,2025-10-07,FOOD
+Snack and juice combo,180,2025-10-08,FOOD
+Evening snacks and tea,70,2025-10-09,FOOD
+Juice corner bill,95,2025-10-10,FOOD

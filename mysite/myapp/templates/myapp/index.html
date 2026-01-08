@@ -10,7 +10,7 @@
                 <div class="mb-5">
                     <label >Expense Name</label>
                 </div>
-                <div class="border">{{expense_form.name}}</div>
+                <div class="border">{{expense_form.description}}</div>
             </div>
 
 
@@ -21,18 +21,55 @@
                 <div class="border">{{expense_form.amount}}</div>
             </div>
             
+            <div class="mx-10">
+                <div class="mb-5">
+                    <label>Date</label>
+                </div>
+                <div class="border">{{ expense_form.date }}</div>
+            </div>
+
 
             <div class="mx-10">
                 <div class="mb-5">
                     <label >Category</label>
                 </div>
-            <div class="border">{{expense_form.category}}</div>
+                <div class="border">{{expense_form.category}}</div>
             </div>
 
-            <div class="mx-10 mt-8">
-                <button class="bg-green-500 px-5 py-2 rounded-lg text-white font-bold ">Add</button>
+            {% if suggested_category %}
+                <div class="mx-10 mt-2">
+                    <p class="text-sm text-gray-600">
+                        Suggested Category:
+                        <span class="font-semibold">{{ suggested_category }}</span>
+                        (You can change it if it’s wrong)
+                    </p>    
+                </div>
+            {% endif %}
+
+            
+
+            <div class="mx-10 mt-8 flex space-x-4">
+
+                <!-- Step 1: ML Suggestion -->
+                <button
+                    class="bg-blue-500 px-5 py-2 rounded-lg text-white font-bold"
+                    type="submit"
+                    name="action"
+                    value="suggest">
+                    Get Suggestion
+                </button>
+
+                <!-- Step 2: Final Save -->
+                <button
+                    class="bg-green-500 px-5 py-2 rounded-lg text-white font-bold"
+                    type="submit"
+                    name="action"
+                    value="save">
+                    Add
+                </button>
 
             </div>
+
 
         </div> 
         
@@ -50,7 +87,7 @@
         <hr class="m-10">
         {% for expense in expenses %}
         <div class="expense-row fles-wrap px-20 py-5">
-            <span class="font-bold">{{expense.name}}</span>
+            <span class="font-bold">{{expense.description}}</span>
             <span class="font-bold">Rs.{{expense.amount|intcomma}}</span>
             <span class="font-bold">{{expense.category}}</span>
             <span class="font-bold">{{expense.date}}</span>
@@ -99,6 +136,21 @@
         </div>
 
     </div>
+
+    {% if forecast %}
+    <div class="flex">
+        <div class="w-1/3 shadow-lg ml-10 rounded-lg">
+            <h1 class="ml-10 font-bold text-gray-500">NEXT MONTH (FORECAST)</h1>
+            <h1 class="ml-10 my-5 text-2xl text-blue-500 font-bold">
+                Rs.{{ forecast.predicted_total|intcomma }}
+            </h1>
+            <p class="ml-10 mb-5 text-xs text-gray-500">
+                Approx expense for {{ forecast.next_month }}/{{ forecast.next_year }}
+            </p>
+        </div>
+    </div>
+    {% endif %}
+
 
     <div class="flex">
         <div class="w-1/2 shadow-lg m-10">
